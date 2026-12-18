@@ -1,189 +1,223 @@
- <div align="center">
+ 
+<div align="center">
 
-# Praniga B.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=220&section=header&text=PRANIGA%20B.&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20DATA%20SCIENCE%20ENGINEER&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
 
-### Artificial Intelligence & Data Science Engineering Student
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer;Exploring+Machine+Learning+%26+Deep+Learning;Building+Intelligent+Applications;Full-Stack+Developer+in+Progress;Turning+Ideas+Into+Real+Projects" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&duration=3000&pause=1000&color=C41620&center=true&vCenter=true&width=600&lines=Exploring+AI+%26+Machine+Learning;Building+Intelligent+Applications;Developing+Full-Stack+Projects;Learning+by+Building+and+Experimenting" alt="Introduction" />
+<br/>
 
-<a href="https://github.com/Praniga16"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/praniga-b-935995338/"><img src="https://img.shields.io/badge/LinkedIn-E8A5AB?style=for-the-badge&logo=linkedin&logoColor=5A0106" alt="LinkedIn" /></a>
+<a href="https://github.com/Praniga16">
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/praniga-b-935995338/">
+<img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:">
+<img src="https://img.shields.io/badge/Connect-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=Praniga16&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/user-male-circle.png" width="24" alt="" /> About Me
+## ◈ About Me
 
-I'm an Artificial Intelligence and Data Science Engineering student passionate about technology, problem-solving, and building practical applications.
+Hello! I'm **Praniga**, an Artificial Intelligence and Data Science Engineering student passionate about building intelligent and practical software solutions.
 
-I enjoy exploring how AI can address real-world challenges while developing software that makes everyday tasks simpler and more efficient. My goal is to become an **AI Engineer** by combining strong programming fundamentals with hands-on project experience.
+I enjoy exploring the intersection of Artificial Intelligence, Machine Learning, and Software Development. I believe in learning by building, experimenting with new technologies, and solving problems through code.
 
-- Artificial Intelligence, Machine Learning, and Generative AI
-- Python, Java, and Data Structures & Algorithms
-- Web applications and full-stack development
-- Logical thinking and problem-solving
-- Hands-on learning through practical projects
+- 🎓 AI & Data Science Engineering Student
+- 🤖 Interested in Artificial Intelligence and Generative AI
+- 💻 Developing skills in Python, Java and Full-Stack Development
+- 🧠 Practising Data Structures, Algorithms and Problem Solving
+- 🚀 Working towards becoming an AI Engineer
 
----
-
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/brain.png" width="24" alt="" /> Areas of Interest
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-FCE7F3?style=for-the-badge&logo=probot&logoColor=9D174D" alt="Artificial Intelligence" />
-<img src="https://img.shields.io/badge/Machine%20Learning-F3E8FF?style=for-the-badge&logo=scikitlearn&logoColor=7E22CE" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/Generative%20AI-DBEAFE?style=for-the-badge&logo=openai&logoColor=1D4ED8" alt="Generative AI" />
-<img src="https://img.shields.io/badge/Data%20Science-E0E7FF?style=for-the-badge&logo=python&logoColor=3730A3" alt="Data Science" />
-<img src="https://img.shields.io/badge/Full--Stack%20Development-FCE7F3?style=for-the-badge&logo=react&logoColor=9D174D" alt="Full-Stack Development" />
-
-</div>
+**My philosophy:** Learn continuously. Build consistently. Improve every day.
 
 ---
 
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/code.png" width="24" alt="" /> Technical Skills
+## ◈ Technical Arsenal
 
-**Programming Languages**
+### Programming Languages
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c&theme=light" alt="Python, Java, C" />
-</div>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark"/>
+</p>
 
-**AI, Machine Learning & Computer Vision**
+### AI / Machine Learning / Deep Learning
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=light" alt="TensorFlow and OpenCV" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/Machine%20Learning-C41620?style=flat-square" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/Deep%20Learning-B794F4?style=flat-square" alt="Deep Learning" />
-<img src="https://img.shields.io/badge/Generative%20AI-3B82F6?style=flat-square" alt="Generative AI" />
-</div>
+<img src="https://img.shields.io/badge/Machine%20Learning-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative%20AI-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-DB2777?style=for-the-badge"/>
+</p>
 
-**Web Development**
+### Web Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,django,flask&theme=dark"/>
+</p>
+
+### Databases & Developer Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vscode&theme=dark"/>
+</p>
+
+---
+
+## ◈ Featured Projects
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,django,flask&theme=light" alt="HTML, CSS, JavaScript, React, Django and Flask" />
+
+### 01. EcoSort AI
+**AI-Powered Waste Segregation System**
+
+<a href="https://github.com/Praniga16/Ecosort">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </div>
 
-**Databases, Tools & Platforms**
+An intelligent waste classification application that uses deep learning and transfer learning to identify waste categories from images.
+
+- Classifies six waste categories.
+- Image upload and live camera support.
+- Displays predicted classes and confidence.
+- Provides waste disposal guidance.
+
+`Python` `TensorFlow` `MobileNetV2` `CNN` `Flask`
+
+---
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vscode&theme=light" alt="PostgreSQL, MySQL, SQLite, Git, GitHub and VS Code" />
+
+### 02. SecurePass
+**Secure Password Management Application**
+
+<a href="https://github.com/Praniga16/Secure-vault">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+A password manager built to organize credentials and simplify password management through a secure web interface.
+
+- Encrypted password storage.
+- Password generator.
+- Show / hide password functionality.
+- Search, filtering and favorites.
+- Credential management dashboard.
+
+`Python` `Django` `PostgreSQL` `Fernet Encryption`
+
+---
+
+<div align="center">
+
+### 03. Smart To-Do List
+**Personal Task Management Application**
+
+<a href="https://github.com/Praniga16/personal-to-do">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+A simple productivity application designed to organize daily activities and manage tasks efficiently.
+
+- Create and manage tasks.
+- Set task priorities and deadlines.
+- Track completion status.
+- Organize daily activities.
+
+`HTML` `CSS` `JavaScript` `Python` `Flask` `SQLite`
+
+---
+
+<div align="center">
+
+### 04. Personal Portfolio
+**Personal Developer Portfolio**
+
+</div>
+
+A responsive portfolio website showcasing my technical skills, projects and development journey.
+
+`React` `JavaScript` `CSS` `Vite`
+
+---
+
+## ◈ Certifications
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ORACLE-Generative%20AI%20Professional-F97316?style=for-the-badge&logo=oracle&logoColor=white"/>
+
+**Oracle Cloud Infrastructure Generative AI Professional**
+
+Completed: October 2025
+
 </div>
 
 ---
 
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/folder-invoices.png" width="24" alt="" /> Featured Projects
+## ◈ Currently Exploring
 
-### EcoSort AI — Waste Segregation System
-
-<a href="https://github.com/Praniga16/Ecosort"><img src="https://img.shields.io/badge/View%20Project-FCE7F3?style=for-the-badge&logo=github&logoColor=9D174D" alt="View EcoSort AI repository" /></a>
-
-An image-classification application that identifies waste categories using deep learning and transfer learning to support better waste segregation.
-
-- Classifies cardboard, glass, metal, paper, plastic, and trash
-- Supports image uploads and live camera input
-- Displays predicted categories and confidence information
-- Provides disposal guidance through a web interface
-
-**Technologies:** Python, TensorFlow, MobileNetV2, CNN, Flask
-
-### SecurePass — Password Manager
-
-<a href="https://github.com/Praniga16/Secure-vault"><img src="https://img.shields.io/badge/View%20Project-F3E8FF?style=for-the-badge&logo=github&logoColor=7E22CE" alt="View SecurePass repository" /></a>
-
-A password-management application designed to help users organize and manage their credentials through a convenient interface.
-
-- Password storage and organization
-- Password generation
-- Show/hide password functionality
-- Search, filtering, and favorites
-
-**Technologies:** Python, Django, PostgreSQL
-
-### Smart To-Do List — Task Management Application
-
-<a href="https://github.com/Praniga16/personal-to-do"><img src="https://img.shields.io/badge/View%20Project-E0E7FF?style=for-the-badge&logo=github&logoColor=3730A3" alt="View Smart To-Do List repository" /></a>
-
-A task-management application that helps users organize daily activities, prioritize tasks, and monitor their progress.
-
-- Create and manage tasks
-- Set priorities and deadlines
-- Track task completion
-- Organize daily activities efficiently
-
-**Technologies:** HTML, CSS, JavaScript, Python, Flask, SQLite
-
-### Personal Portfolio
-
-A portfolio website showcasing my technical skills, projects, and development journey.
-
-- Responsive interface and modern design
-- Interactive elements and animations
-- Professional profile and project showcase
-
-**Technologies:** React, JavaScript, CSS, Vite
-
----
-
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/certificate.png" width="24" alt="" /> Certifications
-
-- **Oracle Cloud Infrastructure Generative AI Professional** — Oracle, completed October 2025
-
----
-
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/book.png" width="24" alt="" /> Currently Learning
-
-- Machine Learning and Deep Learning
-- Generative AI and intelligent applications
-- Data Structures and Algorithms
+- Artificial Intelligence & Machine Learning
+- Deep Learning and Neural Networks
+- Generative AI and LLM Applications
+- Data Structures & Algorithms
 - Django and FastAPI
-- Full-Stack Development
+- Full-Stack Application Development
 
 ---
 
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/combo-chart.png" width="24" alt="" /> GitHub Statistics
+## ◈ GitHub Analytics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Praniga16&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=C41620&icon_color=3B82F6&text_color=4B5563" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Praniga16&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praniga16&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=C41620&text_color=4B5563" alt="Most-used languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praniga16&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9"/>
 
 <br/><br/>
 
+<img width="75%" src="https://streak-stats.demolab.com/?user=Praniga16&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA"/>
 
-<!-- GitHub Contribution Streak -->
-<div align="center">
-  <a href="https://github.com/Praniga16">
-    <img
-      src="https://streak-stats.demolab.com/?user=Praniga16&theme=default&hide_border=true&background=FFFFFF&ring=C41620&fire=E8A5AB&currStreakLabel=C41620&sideLabels=4B5563&dates=9CA3AF&currStreakNum=4B5563&sideNums=4B5563"
-      alt="Praniga's GitHub Contribution Streak"
-      width="70%"
-    />
-  </a>
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Praniga16&bg_color=0D1117&color=60A5FA&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+
 </div>
-
 
 ---
 
-## <img src="https://img.icons8.com/ios-filled/50/9D174D/sparkling.png" width="24" alt="" /> Beyond Coding
+## ◈ Beyond the Code
 
-- My favourite colour is blue.
-- I love cats and their playful personalities.
-- I enjoy exploring new ideas and technologies.
-- I like turning ideas into practical projects.
-- I believe mistakes are opportunities to learn and improve.
+- 💙 Blue is my favourite colour.
+- 🐱 Cat lover.
+- 🌍 Curious about technology and the world.
+- 💡 Enjoy experimenting with new ideas.
+- 🚀 Believe in continuous learning and growth.
+
+---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=16&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Stay+curious.;Keep+learning.;Build+something+meaningful." alt="Personal motto" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=500&lines=Think.+Create.+Innovate.;Code+Your+Ideas+Into+Reality.;The+Best+Version+Is+Always+In+Progress." />
 
-### Learn something new. Build something meaningful.
+### "Turning curiosity into code, and ideas into innovation."
 
-*Thanks for visiting my GitHub profile!*
-
-<a href="https://github.com/Praniga16">GitHub</a> ·
+<a href="https://github.com/Praniga16">GitHub</a> •
 <a href="https://www.linkedin.com/in/praniga-b-935995338/">LinkedIn</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=120&section=footer"/>
 
 </div>
