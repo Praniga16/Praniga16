@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:1D4ED8,100:7C3AED&amp;height=250&amp;section=header&amp;text=PRANIGA%20B.&amp;fontSize=65&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=ARTIFICIAL%20INTELLIGENCE%20%26%20DATA%20SCIENCE&amp;descSize=17&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="Praniga AI and Data Science banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:7C3AED&amp;height=250&amp;section=header&amp;text=PRANIGA%20B.&amp;fontSize=65&amp;fontColor=FFFFFF&amp;animation=fadeIn" width="100%" alt="PRANIGA B - AI and Data Science"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Aspiring+AI+Engineer;Exploring+Machine+Learning;Building+Intelligent+Applications;Turning+Ideas+Into+Reality" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Aspiring+AI+Engineer;Building+Intelligent+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Reality" alt="Animated introduction"/>
 
 <br/><br/>
 
 <a href="https://github.com/Praniga16">
-<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/praniga-b-935995338/">
-<img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
 </a>
 
 </div>
