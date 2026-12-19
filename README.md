@@ -1,23 +1,20 @@
- 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=220&section=header&text=PRANIGA%20B.&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20DATA%20SCIENCE%20ENGINEER&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer;Exploring+Machine+Learning+%26+Deep+Learning;Building+Intelligent+Applications;Full-Stack+Developer+in+Progress;Turning+Ideas+Into+Real+Projects" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:1D4ED8,100:7C3AED&amp;height=250&amp;section=header&amp;text=PRANIGA%20B.&amp;fontSize=65&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=ARTIFICIAL%20INTELLIGENCE%20%26%20DATA%20SCIENCE&amp;descSize=17&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="Praniga AI and Data Science banner"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Aspiring+AI+Engineer;Exploring+Machine+Learning;Building+Intelligent+Applications;Turning+Ideas+Into+Reality" alt="Typing introduction"/>
+
+<br/><br/>
+
 <a href="https://github.com/Praniga16">
-<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/praniga-b-935995338/">
-<img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:">
-<img src="https://img.shields.io/badge/Connect-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=Praniga16&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
+<a href="https://www.linkedin.com/in/praniga-b-935995338/">
+<img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
+</a>
 
 </div>
 
