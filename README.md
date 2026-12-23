@@ -186,7 +186,7 @@ Completed: October 2025
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=Praniga16&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Praniga16&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA&cache_seconds=86400"/>
 
 <br/><br/>
 
